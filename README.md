@@ -1,4 +1,4 @@
-# brieblue-listing-agent
+# brieblue-buying-agent
 
 A photo-to-purchase **agent** for artisan textiles — built for Brieblue, an
 importer of Asian artisan goods, for the Muse Ember Hackathon.
