@@ -64,6 +64,48 @@ this niche, so a label can be a confident guess. Nothing this agent writes
 publishes itself: **a human verifies every listing before it goes live.**
 The agent drafts fast; the seller stays the authority.
 
+## What it gets wrong
+
+Field test, Esperanza Peace Market, Nov 27, 2026: 21 photos of other
+vendors' textiles, every one verified by the dealer afterward. **17 right,
+4 wrong, 0 unverified.** Every full-piece shot was right — 15 for 15. All
+four misses were close-ups or scraps:
+
+- A black Mexican huipil, shot too close, cropped out the neckline and the
+  shape of the garment; the agent read the geometric cross-stitch and
+  called it **Balochi**. The full shot of the same garment was called
+  Mexican, correctly.
+- An Indian kantha close-up: the agent read the stitchwork as weaving and
+  called it a **hill-tribe throw** — and the comps followed the wrong
+  technique into woven throws.
+- A hand-embroidered panel by a named maker (Maria Ester Cervin Barriga,
+  Tzintzuntzan, Michoacán), the artist present at the market: genre right
+  ("Mexican folk embroidery," mis-tagged "Otomi style"), artist and
+  provenance invisible. The comps priced it $10–155 as anonymous folk art.
+- Two fabric scraps from a vendor's remnants: called hill tribe (Akha /
+  Hmong). The dealer ruled them **Guatemalan**, settled against the full
+  image of a huipil and confirmed Guatemalan pieces in the same test — and
+  notes they could as easily be mistaken for an unconfirmed Myanmar top in
+  his own collection. A scrap cannot be verified.
+
+On the dealer's own stock (17 more runs), the same limits held. An
+appliqué from **Laos** was called Kuna mola, Panama on both framings — and
+eBay's image search made the same mola match ($50–185), so the checker can
+share the checked model's blind spot. Hill-tribe pieces come back "Hmong"
+with no subgroup or region: technique, object, and motif vocabulary are
+reliable; precise origin often is not. A red Uzbek suzani was identified
+correctly, but its Cyrillic inscription was registered as motif and never
+read.
+
+The comps fail in their own ways, and those stay published too: fringe
+read as straps pulled bag listings; one comp range ran $19.99–$988.24; one
+suzani comp was itself mislabeled "Tapestry."
+
+The rule the test proved: **whole piece, flat, full frame.** Full shots
+went 15 for 15. Close-ups and scraps went 2 for 6 — and the two that
+worked are the ones where the stitch or the pattern itself is the
+identifier.
+
 ## Cost
 
 One listing costs about **$0.0003** at Muse Ember prices ($0.10 / $0.50 per
